@@ -1,5 +1,6 @@
 package com.example.kitchen
 
+import android.annotation.SuppressLint
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -27,6 +28,7 @@ import com.example.kitchen.domain.model.User
 import com.example.kitchen.presentation.profile.ProfileUiState
 import com.example.kitchen.presentation.profile.ProfileViewModel
 
+@SuppressLint("UnusedBoxWithConstraintsScope")
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ProfileScreen(
